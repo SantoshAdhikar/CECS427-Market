@@ -1,7 +1,6 @@
-### Export & Styling (screenshots-ready)
-You can export a PNG for each round (plus a final image) and customize sizes:
+# CECS 427 – Market and Strategic Interaction in Network
+This project implements the Market Clearing Algorithm (Demange–Gale–Sotomayor) for a bipartite market using Python and NetworkX.  
+It visualizes the preferred-seller graph, computes equilibrium prices, and exports each round as a plotted PNG for analysis.
 
-```bash
-python ./market_strategy.py market.gml --plot --interactive \
-  --save-dir plots --no-show --dpi 220 \
-  --font-size 12 --buyer-size 900 --seller-size 1300 --x-gap 2.4
+## Run Example
+python ./market_strategy.py market.gml --plot --interactive --save-dir plots --no-show
